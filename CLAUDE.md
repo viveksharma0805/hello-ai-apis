@@ -19,9 +19,9 @@ This file is written by Vivek's tutor (Claude, in the "AI Builder Track" project
 - No client data, ever. Sample or synthetic data only.
 
 ## Current state (2026-12-01)
-Done: repo cloned; README.md, requirements.txt (anthropic, openai, python-dotenv) committed and pushed; .venv created; .env holds ANTHROPIC_API_KEY and OPENAI_API_KEY.
+Done: repo cloned; README.md, requirements.txt (anthropic, openai, python-dotenv) committed and pushed; .venv created (VS Code auto-activates it); .env holds ANTHROPIC_API_KEY and OPENAI_API_KEY. main.py typed by Vivek and runs: both APIs reply. main.py + CLAUDE.md committed and pushed.
 
-Next: Vivek types `main.py` (plan below), runs it, commits and pushes it, then practises one branch (create, commit, merge into main, push).
+Next: branch practice — branch `add-run-instructions`, Vivek adds a "How to run" section to README.md by hand, commits, switches to main, merges, pushes, deletes the branch. After Phase 0's repo work: portfolio site on GitHub Pages (separate repo).
 
 ## Plan for main.py (what the tutor gave him)
 - `load_dotenv()` loads keys from `.env`.
